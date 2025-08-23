@@ -147,7 +147,7 @@ public class CameraController : MonoBehaviour
             Vector3 forward = Vector3.Cross(right, Vector3.up).normalized;
 
             float zoomFactor = currentZoom / 50f;
-            Vector3 panDelta = (-right * delta.x + forward * delta.y) * panSpeed * zoomFactor * 0.01f;
+            Vector3 panDelta = (-right * delta.x + -forward * delta.y) * panSpeed * zoomFactor * 0.01f;
 
             targetPan += panDelta;
 
